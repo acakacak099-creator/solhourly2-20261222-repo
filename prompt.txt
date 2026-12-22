@@ -1,0 +1,6 @@
+Standing rule from the user (28 Nov 2026): work all free make.fun bounties,
+skip paid ones, follow the six-step workflow (scout, research, build fresh,
+test/mock-judge, verify checks green, submit and learn), act autonomously
+without per-step approval, and report only results. This entry was built
+fresh from the official kit rules for the Hourly Solana Trading Bot
+Challenge (Dec 22).
